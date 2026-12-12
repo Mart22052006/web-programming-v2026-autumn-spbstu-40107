@@ -8,7 +8,9 @@ body {
   padding: clamp(1rem, 4vw, 2.5rem) 0.85rem;
   background: #172621;
   color: #f4f7f4;
-  font: 1rem/1.5 system-ui, sans-serif;
+  font:
+    1rem/1.5 system-ui,
+    sans-serif;
 }
 
 main {
@@ -35,7 +37,7 @@ button {
   cursor: pointer;
 }
 
-#new-game,
+.new-game,
 dialog button {
   padding: 0.55rem 0.8rem;
   border: 1px solid #709184;
@@ -45,17 +47,17 @@ dialog button {
   font-weight: 650;
 }
 
-#new-game:hover,
+.new-game:hover,
 dialog button:hover {
   background: #3a5950;
 }
 
-#status {
+.status {
   margin: 0.85rem 0 0.65rem;
   font-weight: 650;
 }
 
-#board {
+.board {
   display: grid;
   grid-template-columns: repeat(8, minmax(0, 1fr));
   border: 2px solid #86a292;
@@ -92,7 +94,7 @@ dialog button:hover {
   color: #421822;
 }
 
-.square[aria-pressed="true"] {
+.square[aria-pressed='true'] {
   box-shadow: inset 0 0 0 0.28rem #f8d462;
   background: #8aa363;
   color: #152e23;
@@ -104,15 +106,15 @@ dialog button:hover {
   outline-offset: -0.22rem;
 }
 
-.square.legal .piece::after {
+.available-move {
   position: absolute;
   inset: 34%;
   border-radius: 50%;
   background: #173a2a88;
-  content: "";
+  pointer-events: none;
 }
 
-.square.capture .piece::after {
+.square.capture .available-move {
   inset: 4%;
   border: 0.28rem solid #682929aa;
   background: transparent;
@@ -139,21 +141,32 @@ dialog button:hover {
 }
 
 .piece {
-  font: clamp(1.25rem, 8vw, 3.65rem)/1 "DejaVu Sans", "Arial Unicode MS", sans-serif;
-  pointer-events: none;
+  font:
+    clamp(1.25rem, 8vw, 3.65rem)/1 'DejaVu Sans',
+    'Arial Unicode MS',
+    sans-serif;
 }
 
 .piece.white {
   color: #fffaf0;
-  text-shadow: 1px 0 #193027, -1px 0 #193027, 0 -1px #193027, 0 1px #193027, 0 2px 2px #193027;
+  text-shadow:
+    1px 0 #193027,
+    -1px 0 #193027,
+    0 -1px #193027,
+    0 1px #193027,
+    0 2px 2px #193027;
 }
 
 .piece.black {
   color: #142b23;
-  text-shadow: 1px 0 #b1c6b7, -1px 0 #b1c6b7, 0 -1px #b1c6b7, 0 1px #b1c6b7;
+  text-shadow:
+    1px 0 #b1c6b7,
+    -1px 0 #b1c6b7,
+    0 -1px #b1c6b7,
+    0 1px #b1c6b7;
 }
 
-#board-hint {
+.board-hint {
   margin: 0.8rem 0 0;
   color: #cbdcd2;
 }
@@ -182,7 +195,7 @@ dialog h2 {
   gap: 0.5rem;
 }
 
-dialog button.cancel {
+dialog .cancel {
   width: 100%;
   margin-top: 0.75rem;
   background: transparent;
