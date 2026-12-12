@@ -8,7 +8,9 @@ body {
   padding: clamp(1rem, 8vw, 5rem) 1rem;
   background: #edf2f8;
   color: #162238;
-  font: 1rem/1.55 system-ui, sans-serif;
+  font:
+    1rem/1.55 system-ui,
+    sans-serif;
 }
 
 main {
@@ -60,29 +62,29 @@ h1 {
   font-size: 0.875rem;
 }
 
-.task--done {
+.task-done {
   --icon-background: #e1f4e9;
   --status-color: #176442;
 }
 
-.task--done::before {
-  content: "\2705" / "";
+.task-done::before {
+  content: '\2705' / '';
 }
 
-.task--in-progress {
+.task-in-progress {
   --icon-background: #fff2d7;
   --status-color: #765016;
 }
 
-.task--in-progress::before {
-  content: "\23F3" / "";
+.task-in-progress::before {
+  content: '\23F3' / '';
 }
 
-.task--cancelled {
+.task-cancelled {
   --icon-background: #fce6e8;
   --status-color: #983242;
 }
 
-.task--cancelled::before {
-  content: "\274C" / "";
+.task-cancelled::before {
+  content: '\274C' / '';
 }
