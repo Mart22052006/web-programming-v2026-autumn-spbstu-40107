@@ -8,7 +8,9 @@ body {
   padding: clamp(1.25rem, 5vw, 3rem) 1rem;
   background: #edf2f8;
   color: #162238;
-  font: 1rem/1.5 system-ui, sans-serif;
+  font:
+    1rem/1.5 system-ui,
+    sans-serif;
 }
 
 main {
@@ -85,8 +87,12 @@ select {
 select {
   padding-right: 1.65rem;
   appearance: none;
-  background-image: linear-gradient(45deg, transparent 50%, #465773 50%), linear-gradient(135deg, #465773 50%, transparent 50%);
-  background-position: right 0.85rem center, right 0.55rem center;
+  background-image:
+    linear-gradient(45deg, transparent 50%, #465773 50%),
+    linear-gradient(135deg, #465773 50%, transparent 50%);
+  background-position:
+    right 0.85rem center,
+    right 0.55rem center;
   background-repeat: no-repeat;
   background-size: 0.3rem 0.3rem;
 }
@@ -101,10 +107,6 @@ button {
   font-size: 0.875rem;
   font-weight: 650;
   cursor: pointer;
-}
-
-button:hover:not(:disabled) {
-  filter: brightness(0.88);
 }
 
 button:disabled,
@@ -170,6 +172,10 @@ select:disabled {
   margin-top: 0.45rem;
 }
 
+button:hover:not(:disabled) {
+  filter: brightness(0.88);
+}
+
 .reports h3:not(:first-of-type) {
   margin-top: 1.15rem;
 }
@@ -191,13 +197,13 @@ select:disabled {
   margin: 0;
 }
 
-@media (max-width: 54rem) {
+@media (width <= 54rem) {
   .layout {
     grid-template-columns: 1fr;
   }
 }
 
-@media (max-width: 32rem) {
+@media (width <= 32rem) {
   .add-user {
     grid-template-columns: minmax(0, 1fr);
   }
